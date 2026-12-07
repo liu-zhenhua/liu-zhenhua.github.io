@@ -22,7 +22,7 @@
 
 | 论文 | 元数据及身份核验 |
 | --- | --- |
-| Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution | [arXiv](https://arxiv.org/abs/2608.03483)、[项目页面](https://fleetfootwork.github.io/BCP/)。论文首页列出 MSRA 和用户提供的微软邮箱，项目页确认共同第一作者。 |
+| Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution | 用户于 2026-12-07 确认该论文已被 AAAI 2027 录用。[arXiv](https://arxiv.org/abs/2608.03483)、[项目页面](https://fleetfootwork.github.io/BCP/)。论文首页列出 MSRA 和用户提供的微软邮箱，项目页确认共同第一作者。 |
 | A Survey on Vision Transformer | [Crossref](https://api.crossref.org/works/10.1109/TPAMI.2022.3152247)、[arXiv](https://arxiv.org/abs/2012.12556)。正式期刊信息是 IEEE TPAMI 45(1):87–110, 2023；arXiv 标题为 Visual Transformer，接受年份为 2022。页面使用正式期刊标题和出版年份。 |
 | Instance-Aware Dynamic Neural Network Quantization | [CVF](https://openaccess.thecvf.com/content/CVPR2022/html/Liu_Instance-Aware_Dynamic_Neural_Network_Quantization_CVPR_2022_paper.html)、[官方代码](https://github.com/huawei-noah/Efficient-Computing/tree/master/Quantization/DynamicQuant)、[Yunhe Wang 主页](https://www.wangyunhe.site/)。官方代码原始实现由当前账号 liu-zhenhua 提交；合作者主页标注 Oral Presentation。 |
 | Post-Training Quantization for Vision Transformer | [NeurIPS Proceedings](https://proceedings.neurips.cc/paper/2021/hash/ec8956637a99787bd197eacd77acce5e-Abstract.html)、论文原文及合作者主页。 |

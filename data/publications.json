@@ -15,8 +15,8 @@
       "Jiaolong Yang",
       "Baining Guo"
     ],
-    "venue": "arXiv",
-    "year": 2026,
+    "venue": "AAAI",
+    "year": 2027,
     "category": "Embodied AI",
     "image": "assets/images/bcp.webp",
     "image_alt": "BCP learns whether to continue an action chunk or replan from a new observation.",
