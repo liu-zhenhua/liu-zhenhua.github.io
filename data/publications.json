@@ -344,7 +344,7 @@
     ],
     "venue": "CVPR",
     "year": 2022,
-    "distinction": "Oral Presentation",
+    "distinction": "Poster",
     "category": "Efficient AI",
     "image": "assets/images/dynamic-quant.webp",
     "image_alt": "A bit controller assigns different quantization bit widths according to the input image.",
